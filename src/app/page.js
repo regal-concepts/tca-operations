@@ -6,7 +6,7 @@ export default function HomePage() {
       <div className="w-full max-w-md space-y-6 rounded-xl border bg-background p-8 shadow-sm">
         <div className="space-y-1">
           <h1 className="text-2xl font-semibold tracking-tight">
-            TCA Operations
+            TCA Operations Dashboard
           </h1>
           <p className="text-sm text-muted-foreground">
             Starter workspace scaffold. Choose an area to continue.
