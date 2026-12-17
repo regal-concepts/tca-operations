@@ -1,0 +1,17 @@
+# Code owners for automatic PR review assignment.
+# Replace placeholder handles with actual GitHub usernames or teams.
+
+# Default owner for everything in the repository
+* @replace-with-owner
+
+# Product documentation (stories, sprints, wireframes)
+/docs/ @replace-with-owner
+
+# Database migrations
+/supabase/migrations/ @replace-with-owner
+
+# Server business logic
+/src/server/ @replace-with-owner
+
+# Generated shadcn/ui components (avoid manual edits)
+/src/components/ui/ @replace-with-owner
