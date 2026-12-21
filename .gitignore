@@ -24,8 +24,10 @@
 /build
 
 # supabase
-supabase/.temp
-supabase/.branches
+.supabase/
+supabase/.temp/
+supabase/.branches/
+supabase/signing_keys.json
 
 # env files (track .env.example only)
 .env*
